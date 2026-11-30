@@ -68,6 +68,38 @@
     line-height: 2;
   }
   .hero-contact a { color: #1a73e8; }
+  .hero-contact li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #333;
+    font-weight: 400;
+    transition: color .2s ease;
+  }
+  .hero-contact li a:hover { text-decoration: none; color: var(--brand); }
+  .hero-contact .icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: color-mix(in srgb, var(--brand) 10%, #fff);
+    color: var(--brand);
+    flex-shrink: 0;
+    transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease;
+  }
+  .hero-contact li a:hover .icon {
+    background: var(--brand);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--brand) 35%, transparent);
+  }
+  .hero-contact li + li { margin-top: 6px; }
+  .hero-contact .icon svg { width: 15px; height: 15px; display: block; }
+  .hero-contact .c-mail    { --brand: #ea4335; }
+  .hero-contact .c-linkedin { --brand: #0a66c2; }
+  .hero-contact .c-scholar { --brand: #4285f4; }
  
   .hero-bio h1 {
     font-family: 'Lora', serif;
@@ -313,9 +345,9 @@
     <div class="hero-photo">
       <img src="from_denver.PNG" alt="Seung Hyuk Lee">
       <ul class="hero-contact">
-        <li><a href="mailto:hyukiggle@yonsei.ac.kr">E-mail</a></li>
-        <li><a href="https://www.linkedin.com/in/seung-hyuk-lee-74850723b/" target="_blank">LinkedIn</a></li>
-        <li><a href="https://scholar.google.com/citations?user=KhB8NeAAAAAJ&hl=ko" target="_blank">Google Scholar</a></li>
+        <li><a class="c-mail" href="mailto:hyukiggle@yonsei.ac.kr"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>E-mail</a></li>
+        <li><a class="c-linkedin" href="https://www.linkedin.com/in/seung-hyuk-lee-74850723b/" target="_blank"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>LinkedIn</a></li>
+        <li><a class="c-scholar" href="https://scholar.google.com/citations?user=KhB8NeAAAAAJ&hl=ko" target="_blank"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></span>Google Scholar</a></li>
         <!-- <li><a href="cv.pdf" target="_blank">Curriculum Vitae</a></li> -->
       </ul>
     </div>
